@@ -3,26 +3,26 @@
     "id": "prod1",
     "url": "https://www.springfarma.com/rilastil-aqua-intense-72-h-gel-crema-hidratanta-40ml.html",
     "name": "Rilastil Aqua Intense 72H Gel Crema Hidratanta 40ml",
-    "status": "error",
-    "lastCheck": "2026-11-29T18:59:56.163473+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:55:09.964441+00:00",
     "lastChanged": null,
-    "price": "61.12"
+    "price": "76.40"
   },
   {
     "id": "prod2",
     "url": "https://www.springfarma.com/impruvis-probiotic-fast-melt-cu-aroma-de-capsuni-si-zmeura-10-plicuri.html",
     "name": "Impruvis Probiotic Fast Melt Capsuni si Zmeura 10 Plicuri",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:00:09.205679+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:55:22.989887+00:00",
     "lastChanged": null,
-    "price": "40.90"
+    "price": "26.59"
   },
   {
     "id": "prod3",
     "url": "https://www.springfarma.com/magneziu-bisglicinat-premium-60-capsule-boost4life.html",
     "name": "Magneziu Bisglicinat Premium 60 Capsule Boost4Life",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:00:24.422114+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:55:38.098801+00:00",
     "lastChanged": null,
     "price": "79.40"
   },
@@ -30,8 +30,8 @@
     "id": "prod4",
     "url": "https://www.springfarma.com/forcapil-anticaderea-parului-30-comprimate.html",
     "name": "Forcapil Anticaderea Parului 30 Comprimate",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:00:41.813483+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:55:45.531610+00:00",
     "lastChanged": null,
     "price": "74.40"
   },
@@ -39,8 +39,8 @@
     "id": "prod5",
     "url": "https://www.springfarma.com/beres-magneziu-b6-50-tablete-10-tablete-cadou.html",
     "name": "Beres Magneziu B6 50 Tablete + 10 Tablete Cadou",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:00:54.978872+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:55:59.586600+00:00",
     "lastChanged": "2026-05-01",
     "price": "54.40"
   },
@@ -48,8 +48,8 @@
     "id": "prod6",
     "url": "https://www.springfarma.com/ulei-premium-cu-efect-de-intarire-pentru-par-rosemary-and-mint-75-ml-difeel.html",
     "name": "Ulei Premium Intarire Par Rosemary and Mint 75ml Difeel",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:01:13.530607+00:00",
+    "status": "nostock",
+    "lastCheck": "2026-11-30T23:56:05.503309+00:00",
     "lastChanged": null,
     "price": "23.40"
   },
@@ -57,8 +57,8 @@
     "id": "prod7",
     "url": "https://www.springfarma.com/aspenter-75-mg-x-28-comprimate-gastrorezistente.html",
     "name": "Aspenter 75mg 28 Comprimate Gastrorezistente",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:01:30.134823+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:56:15.503564+00:00",
     "lastChanged": null,
     "price": "14.90"
   },
@@ -66,8 +66,8 @@
     "id": "prod8",
     "url": "https://www.springfarma.com/moller-s-omega-3-aroma-portocala-36-pestisori-gumati.html",
     "name": "Moller's Omega 3 Aroma Portocala 36 Pestisori Gumati",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:01:46.319534+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:56:23.888950+00:00",
     "lastChanged": null,
     "price": "62.40"
   },
@@ -75,8 +75,8 @@
     "id": "prod9",
     "url": "https://www.springfarma.com/always-discreet-liners-long-plus-28-bucati.html",
     "name": "Always Discreet Liners Long Plus 28 Bucati",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:02:00.445145+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:56:30.609289+00:00",
     "lastChanged": null,
     "price": "12.40"
   },
@@ -84,8 +84,8 @@
     "id": "prod10",
     "url": "https://www.springfarma.com/bandelete-testare-glicemie-contour-plus-50-bucati-html.html",
     "name": "Bandelete Testare Glicemie Contour Plus 50 Bucati",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:02:17.918797+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:56:38.122985+00:00",
     "lastChanged": null,
     "price": "44.90"
   },
@@ -93,8 +93,8 @@
     "id": "prod11",
     "url": "https://www.springfarma.com/xylo-nasal-1mgml-picaturi-nazale-solutie-x-10-ml.html",
     "name": "Xylo Nasal 1mg/ml Picaturi Nazale Solutie 10ml",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:02:34.774667+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:56:45.656924+00:00",
     "lastChanged": null,
     "price": "8.40"
   },
@@ -102,8 +102,8 @@
     "id": "prod12",
     "url": "https://www.springfarma.com/plasturi-termici-cu-efect-de-incalzire-8-ore-1-buc-sanitayaki.html",
     "name": "Plasturi Termici Efect Incalzire 8 Ore 1 Buc Sanitayaki",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:02:55.071380+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:56:53.998338+00:00",
     "lastChanged": null,
     "price": "4.50"
   },
@@ -111,8 +111,8 @@
     "id": "prod13",
     "url": "https://www.springfarma.com/paracetamol-500mg-20-comprimate-antibiotice.html",
     "name": "Paracetamol 500mg 20 Comprimate",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:03:13.464031+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:57:00.199329+00:00",
     "lastChanged": null,
     "price": "2.60"
   },
@@ -120,17 +120,17 @@
     "id": "prod14",
     "url": "https://www.springfarma.com/enterogermina-forte-10-flacoane-5ml-suspensie-orala.html",
     "name": "Enterogermina Forte 10 Flacoane 5ml Suspensie Orala",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:03:29.386034+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:57:11.013752+00:00",
     "lastChanged": null,
-    "price": "39.90"
+    "price": "33.40"
   },
   {
     "id": "prod15",
     "url": "https://www.springfarma.com/hofigal-gemoderivat-mladite-zmeur-libidou-crescut.html",
     "name": "Hofigal Gemoderivat Mladite Zmeur Libidou Crescut",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:03:43.738645+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:57:23.295215+00:00",
     "lastChanged": null,
     "price": "19.90"
   },
@@ -138,8 +138,8 @@
     "id": "prod16",
     "url": "https://www.springfarma.com/bio-vitality-nikvorm-sirop-pentru-eliminarea-parazitilor-intestinali-60ml.html",
     "name": "Bio Vitality Nikvorm Sirop Eliminare Paraziti Intestinali 60ml",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:04:01.439325+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:57:37.152933+00:00",
     "lastChanged": null,
     "price": "44.10"
   },
@@ -147,8 +147,8 @@
     "id": "prod17",
     "url": "https://www.springfarma.com/teste-de-masurare-a-glicemiei-codefree.html",
     "name": "Teste Masurare Glicemie Codefree",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:04:18.924114+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:57:45.017647+00:00",
     "lastChanged": null,
     "price": "46.90"
   },
@@ -156,17 +156,17 @@
     "id": "prod18",
     "url": "https://www.springfarma.com/lyprinol-complex-lipidic-marin-60-capsule.html",
     "name": "Lyprinol Complex Lipidic Marin 60 Capsule",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:04:35.288484+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:57:57.290882+00:00",
     "lastChanged": null,
-    "price": "123.17"
+    "price": "144.90"
   },
   {
     "id": "prod19",
     "url": "https://www.springfarma.com/enroush-absorbante-bumbac-organic-super-10-bucati.html",
     "name": "Enroush Absorbante Bumbac Organic Super 10 Bucati",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:04:51.410761+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:58:05.941794+00:00",
     "lastChanged": null,
     "price": "24.90"
   },
@@ -174,62 +174,62 @@
     "id": "prod20",
     "url": "https://www.springfarma.com/coenzima-q10-dual-30-capsule.html",
     "name": "Coenzima Q10 Dual 30 Capsule",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:05:08.082986+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:58:15.434985+00:00",
     "lastChanged": null,
-    "price": "33.21"
+    "price": "36.90"
   },
   {
     "id": "prod21",
     "url": "https://www.springfarma.com/parasinus-20-comprimate.html",
     "name": "Parasinus 20 Comprimate",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:05:25.778999+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:58:22.899445+00:00",
     "lastChanged": null,
-    "price": "20.90"
+    "price": "19.90"
   },
   {
     "id": "prod22",
     "url": "https://www.springfarma.com/magneziu-bisglicinat-30-capsule-cosmo-pharm.html",
     "name": "Magneziu Bisglicinat 30 Capsule Cosmo Pharm",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:05:39.901835+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:58:32.867705+00:00",
     "lastChanged": null,
-    "price": "28.90"
+    "price": "24.57"
   },
   {
     "id": "prod23",
     "url": "https://www.springfarma.com/naturalis-rehidrafort-cu-aroma-de-portocale-10-plicuri.html",
     "name": "Naturalis Rehidrafort Aroma Portocale 10 Plicuri",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:05:58.175400+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:58:44.559401+00:00",
     "lastChanged": null,
-    "price": "27.12"
+    "price": "33.90"
   },
   {
     "id": "prod24",
     "url": "https://www.springfarma.com/benesio-tonico-forte-10-ml-tonic-pentru-organism-10-flacoane.html",
     "name": "Benesio Tonico Forte 10ml Tonic Organism 10 Flacoane",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:06:24.456846+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:58:53.336388+00:00",
     "lastChanged": null,
-    "price": "57.52"
+    "price": "72.90"
   },
   {
     "id": "prod25",
     "url": "https://www.springfarma.com/colagen-lichid-ch-alpha-plus-30-fiole-buvabile-gelita-health.html",
     "name": "Colagen Lichid CH-Alpha Plus 30 Fiole Buvabile Gelita Health",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:06:41.743216+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:59:00.989452+00:00",
     "lastChanged": null,
-    "price": "125.72"
+    "price": "147.90"
   },
   {
     "id": "prod26",
     "url": "https://www.springfarma.com/forcapil-formula-fortifianta-pentru-par-si-unghii-180-capsule.html",
     "name": "Forcapil Formula Fortifianta Par si Unghii 180 Capsule",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:06:57.286571+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:59:08.757364+00:00",
     "lastChanged": null,
     "price": "133.90"
   },
@@ -237,8 +237,8 @@
     "id": "prod27",
     "url": "https://www.springfarma.com/crema-dentara-cu-aroma-de-capsuni-tooth-mousse-40-g-gc-dental.html",
     "name": "Crema Dentara Aroma Capsuni Tooth Mousse 40g GC Dental",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:07:31.229740+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:59:15.760229+00:00",
     "lastChanged": null,
     "price": "95.90"
   },
@@ -246,17 +246,17 @@
     "id": "prod28",
     "url": "https://www.springfarma.com/nestle-optifibre-125-g.html",
     "name": "Nestle Optifibre 125g",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:07:47.885599+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:59:26.253021+00:00",
     "lastChanged": null,
-    "price": "27.24"
+    "price": "47.40"
   },
   {
     "id": "prod29",
     "url": "https://www.springfarma.com/magnerot-500-mg-100-comprimate-protector-cardiac.html",
     "name": "Magnerot 500mg 100 Comprimate Protector Cardiac",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:08:10.751111+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:59:35.456628+00:00",
     "lastChanged": null,
     "price": "61.90"
   },
@@ -264,8 +264,8 @@
     "id": "prod30",
     "url": "https://www.springfarma.com/sun-d3-5000-ui-30-capsule-sun-wave-pharma.html",
     "name": "Sun D3 5000 UI 30 Capsule Sun Wave Pharma",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:08:57.991567+00:00",
+    "status": "stock",
+    "lastCheck": "2026-11-30T23:59:55.796648+00:00",
     "lastChanged": null,
     "price": "40.40"
   },
@@ -273,8 +273,8 @@
     "id": "prod31",
     "url": "https://www.springfarma.com/glucomannan-fibre-pentru-slabit-90-capsule-rotta-natura.html",
     "name": "Glucomannan Fibre Pentru Slabit 90 Capsule Rotta Natura",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:09:14.427368+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:00:13.207319+00:00",
     "lastChanged": null,
     "price": "35.40"
   },
@@ -282,44 +282,44 @@
     "id": "prod32",
     "url": "https://www.springfarma.com/benesio-hepafort-30-capsule.html",
     "name": "Benesio Hepafort 30 Capsule",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:09:30.339629+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:00:25.109136+00:00",
     "lastChanged": null,
-    "price": "40.16"
+    "price": "50.20"
   },
   {
     "id": "prod33",
     "url": "https://www.springfarma.com/collanol-20-capsule-adjuvant-articulatii-sanatoase.html",
     "name": "Collanol 20 Capsule Adjuvant Articulatii Sanatoase",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:09:45.702633+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:00:33.542338+00:00",
     "lastChanged": null,
-    "price": "109.40"
+    "price": "108.90"
   },
   {
     "id": "prod34",
     "url": "https://www.springfarma.com/neuroalfa-20-capsule-moi-benesio.html",
     "name": "Neuroalfa 20 Capsule Moi Benesio",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:10:00.455880+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:00:42.546042+00:00",
     "lastChanged": null,
-    "price": "51.92"
+    "price": "65.90"
   },
   {
     "id": "prod35",
     "url": "https://www.springfarma.com/ulei-de-spalare-xerolact-1-l-rilastil.html",
     "name": "Ulei de Spalare Xerolact 1L Rilastil",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:10:19.349624+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:00:51.427266+00:00",
     "lastChanged": null,
-    "price": "73.36"
+    "price": "91.70"
   },
   {
     "id": "prod36",
     "url": "https://www.springfarma.com/imuno-fattore-m-20-comprimate-laborest-italia.html",
     "name": "Imuno Fattore M 20 Comprimate Laborest Italia",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:10:36.860616+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:00:59.043075+00:00",
     "lastChanged": null,
     "price": "141.40"
   },
@@ -327,8 +327,8 @@
     "id": "prod37",
     "url": "https://www.springfarma.com/enroush-absorbante-bumbac-organic-normale-12-bucati.html",
     "name": "Enroush Absorbante Bumbac Organic Normale 12 Bucati",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:10:53.169871+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:01:11.624904+00:00",
     "lastChanged": null,
     "price": "24.90"
   },
@@ -336,8 +336,8 @@
     "id": "prod38",
     "url": "https://www.springfarma.com/magnevie-kids-30-comprimate-masticabile-sanofi.html",
     "name": "Magnevie Kids 30 Comprimate Masticabile Sanofi",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:11:07.652603+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:01:19.727685+00:00",
     "lastChanged": null,
     "price": "45.90"
   },
@@ -345,8 +345,8 @@
     "id": "prod39",
     "url": "https://www.springfarma.com/bioderma-atoderm-gel-de-dus-1l.html",
     "name": "Bioderma Atoderm Gel de Dus 1L",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:11:20.683886+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:01:32.149975+00:00",
     "lastChanged": null,
     "price": "80.40"
   },
@@ -354,8 +354,8 @@
     "id": "prod40",
     "url": "https://www.springfarma.com/rhinxyl-ha-1-mgml-10-ml-spray-nazal.html",
     "name": "Rhinxyl HA 1mg/ml 10ml Spray Nazal",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:11:35.359810+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:01:43.359003+00:00",
     "lastChanged": null,
     "price": "16.60"
   },
@@ -363,8 +363,8 @@
     "id": "prod41",
     "url": "https://www.springfarma.com/panadol-rapid-500-mg-12-comprimate-filmate.html",
     "name": "Panadol Rapid 500mg 12 Comprimate Filmate",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:11:49.326614+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:01:50.659854+00:00",
     "lastChanged": null,
     "price": "5.90"
   },
@@ -372,8 +372,8 @@
     "id": "prod42",
     "url": "https://www.springfarma.com/beres-vitamina-d3-junior-800-ui-50-comprimate.html",
     "name": "Beres Vitamina D3 Junior 800 UI 50 Comprimate",
-    "status": "error",
-    "lastCheck": "2026-11-29T19:12:06.099794+00:00",
+    "status": "stock",
+    "lastCheck": "2026-12-01T00:02:08.888099+00:00",
     "lastChanged": null,
     "price": "29.40"
   }
