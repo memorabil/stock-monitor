@@ -1749,6 +1749,13 @@
       "checked_at": "2026-12-10T01:16:26.110471+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:08:47.616418+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod2": {
@@ -3499,6 +3506,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:16:42.827694+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:09:02.683865+00:00",
       "price": null,
       "price_changed": false
     }
@@ -5253,6 +5267,13 @@
       "checked_at": "2026-12-10T01:16:58.888645+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:09:16.413263+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod4": {
@@ -7003,6 +7024,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:17:14.045580+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:09:32.128791+00:00",
       "price": null,
       "price_changed": false
     }
@@ -8757,6 +8785,13 @@
       "checked_at": "2026-12-10T01:17:28.861134+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:09:48.447550+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod6": {
@@ -10507,6 +10542,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:17:43.272903+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:10:08.882369+00:00",
       "price": null,
       "price_changed": false
     }
@@ -12261,6 +12303,13 @@
       "checked_at": "2026-12-10T01:18:00.129159+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:10:26.901248+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod8": {
@@ -14011,6 +14060,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:18:16.203125+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:10:42.697199+00:00",
       "price": null,
       "price_changed": false
     }
@@ -15765,6 +15821,13 @@
       "checked_at": "2026-12-10T01:18:31.818699+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:10:58.291943+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod10": {
@@ -17515,6 +17578,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:18:47.039420+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:11:15.918909+00:00",
       "price": null,
       "price_changed": false
     }
@@ -19269,6 +19339,13 @@
       "checked_at": "2026-12-10T01:19:02.249953+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:11:34.626462+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod12": {
@@ -21019,6 +21096,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:19:16.235406+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:11:50.107470+00:00",
       "price": null,
       "price_changed": false
     }
@@ -22773,6 +22857,13 @@
       "checked_at": "2026-12-10T01:19:32.539465+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:12:06.844456+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod14": {
@@ -24523,6 +24614,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:19:49.078913+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:12:21.508771+00:00",
       "price": null,
       "price_changed": false
     }
@@ -26277,6 +26375,13 @@
       "checked_at": "2026-12-10T01:20:03.389766+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:12:38.274785+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod16": {
@@ -28027,6 +28132,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:20:18.170656+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:12:56.718479+00:00",
       "price": null,
       "price_changed": false
     }
@@ -29781,6 +29893,13 @@
       "checked_at": "2026-12-10T01:20:35.295658+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:13:12.993903+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod18": {
@@ -31531,6 +31650,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:20:51.641655+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:13:28.172749+00:00",
       "price": null,
       "price_changed": false
     }
@@ -33285,6 +33411,13 @@
       "checked_at": "2026-12-10T01:21:06.797366+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:13:44.915171+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod20": {
@@ -35035,6 +35168,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:21:22.883397+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:14:01.995894+00:00",
       "price": null,
       "price_changed": false
     }
@@ -36789,6 +36929,13 @@
       "checked_at": "2026-12-10T01:21:36.436793+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:14:20.200412+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod22": {
@@ -38539,6 +38686,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:21:48.823981+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:14:37.672534+00:00",
       "price": null,
       "price_changed": false
     }
@@ -40293,6 +40447,13 @@
       "checked_at": "2026-12-10T01:22:05.034891+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:14:53.739365+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod24": {
@@ -42043,6 +42204,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:22:18.608020+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:15:11.282061+00:00",
       "price": null,
       "price_changed": false
     }
@@ -43797,6 +43965,13 @@
       "checked_at": "2026-12-10T01:22:35.221133+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:15:29.990101+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod26": {
@@ -45547,6 +45722,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:22:52.685570+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:15:44.659014+00:00",
       "price": null,
       "price_changed": false
     }
@@ -47301,6 +47483,13 @@
       "checked_at": "2026-12-10T01:23:06.982889+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:16:00.861531+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod28": {
@@ -49051,6 +49240,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:23:22.287319+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:16:15.619860+00:00",
       "price": null,
       "price_changed": false
     }
@@ -50805,6 +51001,13 @@
       "checked_at": "2026-12-10T01:23:35.946430+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:16:32.630362+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod30": {
@@ -52555,6 +52758,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:23:50.809230+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:16:46.970361+00:00",
       "price": null,
       "price_changed": false
     }
@@ -54309,6 +54519,13 @@
       "checked_at": "2026-12-10T01:24:05.443566+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:17:02.860900+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod32": {
@@ -56059,6 +56276,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:24:19.713590+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:17:15.933826+00:00",
       "price": null,
       "price_changed": false
     }
@@ -57813,6 +58037,13 @@
       "checked_at": "2026-12-10T01:24:37.964470+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:17:32.310767+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod34": {
@@ -59563,6 +59794,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:24:55.446269+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:17:47.668490+00:00",
       "price": null,
       "price_changed": false
     }
@@ -61317,6 +61555,13 @@
       "checked_at": "2026-12-10T01:25:11.451851+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:18:02.221743+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod36": {
@@ -63067,6 +63312,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:25:25.580964+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:18:17.179964+00:00",
       "price": null,
       "price_changed": false
     }
@@ -64821,6 +65073,13 @@
       "checked_at": "2026-12-10T01:25:38.940272+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:18:32.889544+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod38": {
@@ -66571,6 +66830,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:25:55.088389+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:18:50.034468+00:00",
       "price": null,
       "price_changed": false
     }
@@ -68325,6 +68591,13 @@
       "checked_at": "2026-12-10T01:26:11.745169+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:19:04.082664+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod40": {
@@ -70075,6 +70348,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:26:27.450508+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:19:21.169109+00:00",
       "price": null,
       "price_changed": false
     }
@@ -71829,6 +72109,13 @@
       "checked_at": "2026-12-10T01:26:41.428803+00:00",
       "price": null,
       "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:19:38.440143+00:00",
+      "price": null,
+      "price_changed": false
     }
   },
   "prod42": {
@@ -73579,6 +73866,13 @@
       "status": "error",
       "changed": false,
       "checked_at": "2026-12-10T01:26:54.868789+00:00",
+      "price": null,
+      "price_changed": false
+    },
+    "2026-12-11": {
+      "status": "error",
+      "changed": false,
+      "checked_at": "2026-12-11T04:19:54.944093+00:00",
       "price": null,
       "price_changed": false
     }
